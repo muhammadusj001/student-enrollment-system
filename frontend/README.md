@@ -2,6 +2,10 @@
 
 Full-stack student enrollment system with an Express/MongoDB backend and a React/Vite frontend.
 
+## Demo Video
+
+https://drive.google.com/file/d/1lbMKWEqufhGqVvfi7gLOLHlRWKzGblTt/view?usp=sharing
+
 ## Requirements
 
 - Node.js 18+ (recommended)
